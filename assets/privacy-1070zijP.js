@@ -1,0 +1,1 @@
+import{F as e,L as t,O as n,t as r}from"./LegalDoc-DmzJFLrI.js";var i=t(),a=e(),o=n();document.documentElement.dataset.screen=`doc`,(0,a.createRoot)(document.getElementById(`root`)).render((0,o.jsx)(i.StrictMode,{children:(0,o.jsx)(`div`,{className:`relative mx-auto flex h-full max-w-[480px] flex-col`,children:(0,o.jsx)(r,{docKey:`privacy`,gameHref:`../`})})}));

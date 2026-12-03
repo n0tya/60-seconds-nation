@@ -8,9 +8,32 @@
     <!-- タイトル画面の背景をスクリプトより先に読み始める（スマホ幅のみ。PC は画面側で大きい版を選ぶ） -->
     <link rel="preload" as="image" href="./art/title-800.webp" media="(max-width: 480px)" fetchpriority="high" />
     <link rel="preload" as="image" href="./brand/logo-800.webp" fetchpriority="high" />
-    <title>60秒国家（仮称）</title>
-    <script type="module" crossorigin src="./assets/index-BoANzGyU.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-ClFdDmR4.css">
+    <title>60秒国家</title>
+    <!-- 公開用の情報（Ver.1.0.0、2026-12-03 確定）。OGP の画像・URL は絶対 URL -->
+    <meta name="description" content="あなたの60秒が、一つの国の100年になる。毎回異なる歴史を楽しめる、無料・登録不要の国家運営ゲーム。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="60秒国家" />
+    <meta property="og:title" content="60秒国家" />
+    <meta property="og:description" content="あなたの60秒が、一つの国の100年になる。毎回異なる歴史を楽しめる、無料・登録不要の国家運営ゲーム。" />
+    <meta property="og:url" content="https://n0tya.github.io/60-seconds-nation/" />
+    <meta property="og:image" content="https://n0tya.github.io/60-seconds-nation/ogp.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="60秒国家 — あなたの60秒が、一つの国の100年になる。" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="60秒国家" />
+    <meta name="twitter:description" content="あなたの60秒が、一つの国の100年になる。毎回異なる歴史を楽しめる、無料・登録不要の国家運営ゲーム。" />
+    <meta name="twitter:image" content="https://n0tya.github.io/60-seconds-nation/ogp.jpg" />
+    <!-- アイコン（サブパスでも読めるよう相対パス） -->
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/main-CJFHusiS.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/LegalDoc-DmzJFLrI.js">
+    <link rel="stylesheet" crossorigin href="./assets/LegalDoc-BYZ2DeRM.css">
   </head>
   <body>
     <div id="root"></div>
